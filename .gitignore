@@ -1,0 +1,17 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Node / tooling
+node_modules/
+dist/
+build/
+
+# Environment
+.env
+
+# IDE files
+.vscode/
+
+# OneDrive temporary files
+~$*
